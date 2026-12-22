@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Porsche Experience (unofficial)</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles/main.css"></head><body>
+<div id="loader" role="status">PORSCHE<i></i></div><div id="curtain"></div><div id="cursor"></div>
+<header><a class="brand" href="#home">PORSCHE</a>
+<button id="menu" aria-label="Menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+<nav><a href="#models">Models</a><a href="#gallery">Gallery</a><a href="#showroom">3D</a><a href="#performance">Performance</a><a href="#about">About</a><a href="#contact">Contact</a><button id="account"><i data-lucide="user"></i> Sign in</button></nav></header>
+<main>
+<section id="home" class="hero"><figure data-photo="Porsche 911 992 Carrera"></figure><div><h1>Nine Eleven</h1><p>Six decades of one silhouette, refined.</p><a class="btn" href="#models">View models</a></div><a class="cue" href="#models">Scroll</a></section>
+<section id="models"><h2>Models</h2><div id="cards" aria-live="polite">Loading models…</div></section>
+<section id="gallery"><div class="pin"><h2>Gallery</h2><div id="track"></div></div></section>
+<section id="showroom"><h2>3D showroom</h2><div id="three"><p id="status">3D view loads as you approach.</p></div><div class="tools"><label class="btn">Open a .glb model<input id="file" type="file" accept=".glb" hidden></label><span id="paint"></span></div></section>
+<section id="performance"><h2>Performance</h2><div class="tabs"></div><dl id="specs" aria-live="polite"></dl><p class="note">Indicative manufacturer figures. They vary by model year and market.</p></section>
+<section id="about" class="split"><figure data-photo="Porsche Museum Stuttgart building"></figure><div><h2>About Porsche</h2><p>Ferdinand Porsche opened his engineering office in Stuttgart in 1931. The first car to carry the family name, the 356, followed in 1948. The 911 arrived in the 1960s and its rear-engined outline is still recognisable today.</p></div></section>
+<section id="contact" class="split">
+<form id="contactForm"><h2>Contact</h2><label>Name<input name="name" required minlength="2" maxlength="80"></label><label>Email<input name="email" type="email" required maxlength="200"></label><label>Message<textarea name="message" rows="4" required minlength="10" maxlength="2000"></textarea></label><button class="btn">Send message</button><output></output></form>
+<form id="newsForm"><h2>Newsletter</h2><label>Email<input name="email" type="email" required maxlength="200"></label><button class="btn">Subscribe</button><output></output></form></section>
+</main>
+<footer><p>Unofficial concept site. Not affiliated with Porsche AG; Porsche names are its trademarks.</p><a href="#home">Back to top</a></footer>
+<dialog id="light"><figure></figure><button class="btn">Close</button></dialog>
+<dialog id="auth"><form id="authForm"><h2>Your account</h2><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required minlength="8"></label><button class="btn" value="in">Sign in</button><button class="btn" value="up">Create account</button><button type="button" id="close">Close</button><output></output></form></dialog>
+<script type="module" src="/src/main.js"></script></body></html>
